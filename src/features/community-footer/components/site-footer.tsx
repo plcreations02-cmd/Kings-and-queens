@@ -64,14 +64,14 @@ export function SiteFooter() {
             <Link
               href="/"
               aria-label="Kings & Queens Home"
-              className="relative z-10 flex h-28 w-28 items-center justify-center overflow-hidden rounded-full border-2 border-teal-200/40 bg-white p-2.5 shadow-[0_16px_40px_rgba(0,0,0,0.42)] transition-transform hover:scale-[1.03] sm:h-32 sm:w-32"
+              className="relative z-10 flex h-36 w-36 items-center justify-center overflow-hidden rounded-full border-2 border-teal-200/40 bg-white p-3.5 shadow-[0_16px_42px_rgba(0,0,0,0.45)] transition-transform hover:scale-[1.03] sm:h-40 sm:w-40 sm:p-4"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/kq-lion-emblem.png"
-                alt="Kings & Queens Lion Emblem"
-                width={512}
-                height={512}
+                src="/kq-logo.png"
+                alt="Kings & Queens"
+                width={1248}
+                height={832}
                 loading="lazy"
                 decoding="async"
                 className="h-full w-full object-contain"

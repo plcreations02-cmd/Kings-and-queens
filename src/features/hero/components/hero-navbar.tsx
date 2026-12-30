@@ -10,19 +10,19 @@ export function HeroNavbar() {
 
   return (
     <header className="fixed inset-x-0 top-0 z-50">
-      <div className="mx-auto flex h-22 max-w-7xl items-center justify-between px-4 sm:h-24 sm:px-8 lg:px-10">
-        <div className="relative flex h-16 w-full items-center justify-between rounded-full border border-white/70 bg-white/88 px-4 shadow-[0_10px_34px_rgba(15,23,42,0.14)] backdrop-blur-xl sm:h-20 sm:px-6">
+      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:h-24 sm:px-8 lg:px-10">
+        <div className="relative flex h-[72px] w-full items-center justify-between rounded-full border border-white/70 bg-white/88 px-3.5 shadow-[0_10px_34px_rgba(15,23,42,0.14)] backdrop-blur-xl sm:h-[82px] sm:px-5">
           <a
             href="#home"
             aria-label="Kings & Queens Home"
-            className="relative z-10 flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-full border border-slate-200/85 bg-white p-1.5 shadow-[0_6px_20px_rgba(15,23,42,0.14)] transition-transform hover:scale-105 sm:h-16 sm:w-16"
+            className="relative z-10 flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-full border border-slate-200/85 bg-white p-1.5 shadow-[0_6px_22px_rgba(15,23,42,0.14)] transition-transform hover:scale-105 sm:h-[72px] sm:w-[72px] sm:p-2"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/kq-lion-emblem.png"
-              alt="Kings & Queens Lion Emblem"
-              width={512}
-              height={512}
+              src="/kq-logo.png"
+              alt="Kings & Queens"
+              width={1248}
+              height={832}
               decoding="async"
               className="h-full w-full object-contain"
             />
