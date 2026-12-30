@@ -1,0 +1,125 @@
+/* Global styles & design tokens for CVIRMS+ */
+
+:root {
+  --app-font-sans: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  --app-font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    font-family: var(--app-font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Skip layout, paint, and compositing work for off-screen below-the-fold sections */
+  main > section:not(#home),
+  main > footer {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 720px;
+  }
+}
+
+/* Seamless infinite left-to-right compact PG image showcase carousel */
+@keyframes pg-marquee-ltr {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.pg-marquee-track {
+  animation: pg-marquee-ltr 30s linear infinite;
+  will-change: transform;
+}
+
+.group:hover .pg-marquee-track {
+  animation-play-state: paused;
+}
+
+/* Seamless infinite right-to-left PG Owner feature carousel */
+@keyframes owner-marquee-rtl {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.owner-marquee-track {
+  animation: owner-marquee-rtl 36s linear infinite;
+  will-change: transform;
+}
+
+.owner-carousel:hover .owner-marquee-track {
+  animation-play-state: paused;
+}
+
+/* Seamless infinite left-to-right Customer Experience feature carousel */
+.customer-marquee-track {
+  animation: pg-marquee-ltr 38s linear infinite;
+  will-change: transform;
+}
+
+.customer-carousel:hover .customer-marquee-track {
+  animation-play-state: paused;
+}
+
+/* Seamless infinite right-to-left Smart Wallet feature carousel */
+.wallet-marquee-track {
+  animation: owner-marquee-rtl 36s linear infinite;
+  will-change: transform;
+}
+
+.wallet-carousel:hover .wallet-marquee-track {
+  animation-play-state: paused;
+}
+
+/* Seamless infinite left-to-right Business Ecosystem feature carousel */
+.ecosystem-marquee-track {
+  animation: pg-marquee-ltr 40s linear infinite;
+  will-change: transform;
+}
+
+.ecosystem-carousel:hover .ecosystem-marquee-track {
+  animation-play-state: paused;
+}
+
+/* Seamless infinite right-to-left Operations & Financial Support carousel */
+.operations-marquee-track {
+  animation: owner-marquee-rtl 38s linear infinite;
+  will-change: transform;
+}
+
+.operations-carousel:hover .operations-marquee-track {
+  animation-play-state: paused;
+}
+
+/* Seamless infinite left-to-right Welfare & Professional Support carousel */
+.welfare-marquee-track {
+  animation: pg-marquee-ltr 38s linear infinite;
+  will-change: transform;
+}
+
+.welfare-carousel:hover .welfare-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pg-marquee-track,
+  .owner-marquee-track,
+  .customer-marquee-track,
+  .wallet-marquee-track,
+  .ecosystem-marquee-track,
+  .operations-marquee-track,
+  .welfare-marquee-track {
+    animation: none;
+  }
+}
