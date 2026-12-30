@@ -64,7 +64,7 @@ export function SiteFooter() {
             <Link
               href="/"
               aria-label="Kings & Queens Home"
-              className="relative z-10 flex h-36 w-36 items-center justify-center overflow-hidden rounded-full border-2 border-teal-200/40 bg-white p-3.5 shadow-[0_16px_42px_rgba(0,0,0,0.45)] transition-transform hover:scale-[1.03] sm:h-40 sm:w-40 sm:p-4"
+              className="relative z-10 flex h-24 w-24 items-center justify-center overflow-hidden rounded-full border-2 border-teal-200/40 bg-white p-0 shadow-[0_14px_36px_rgba(0,0,0,0.42)] transition-transform hover:scale-[1.03] sm:h-28 sm:w-28"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
@@ -74,7 +74,7 @@ export function SiteFooter() {
                 height={832}
                 loading="lazy"
                 decoding="async"
-                className="h-full w-full object-contain"
+                className="m-0 h-full w-full object-contain p-0"
               />
             </Link>
 
