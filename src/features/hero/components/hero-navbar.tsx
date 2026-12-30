@@ -19,10 +19,10 @@ export function HeroNavbar() {
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/kq-logo.png"
+              src="/kq-logo-circle.png"
               alt="Kings & Queens"
-              width={1248}
-              height={832}
+              width={800}
+              height={800}
               decoding="async"
               className="m-0 h-full w-full object-contain p-0"
             />
