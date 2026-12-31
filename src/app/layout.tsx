@@ -76,6 +76,14 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable}`}
       suppressHydrationWarning
     >
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              'try{if(sessionStorage.getItem("kq_intro_video_played")==="1"){document.documentElement.dataset.kqIntro="seen";}}catch(e){}',
+          }}
+        />
+      </head>
       <body className="min-h-screen bg-[#dfe6ed] font-sans text-slate-900 antialiased">
         <AppProviders>{children}</AppProviders>
       </body>

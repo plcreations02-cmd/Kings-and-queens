@@ -123,3 +123,8 @@
     animation: none;
   }
 }
+
+/* Unlayered so display:none overrides Tailwind utility display classes (e.g. flex). */
+html[data-kq-intro="seen"] [data-kq-intro-overlay] {
+  display: none;
+}
