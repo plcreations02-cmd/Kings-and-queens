@@ -2,11 +2,30 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, Info, Lock, ShieldCheck } from "lucide-react";
 import { SiteFooter } from "@/features/community-footer/components/site-footer";
+import { OG_IMAGE, SITE_NAME } from "@/lib/site-config";
+
+const PRIVACY_DESCRIPTION =
+  "Privacy Policy explaining how Kings & Queens approaches information handling for this promotional website and ecosystem.";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — Kings & Queens",
-  description:
-    "Privacy Policy explaining how Kings & Queens approaches information handling for this promotional website and ecosystem.",
+  title: "Privacy Policy",
+  description: PRIVACY_DESCRIPTION,
+  alternates: {
+    canonical: "/privacy-policy",
+  },
+  openGraph: {
+    type: "website",
+    url: "/privacy-policy",
+    title: `Privacy Policy — ${SITE_NAME}`,
+    description: PRIVACY_DESCRIPTION,
+    images: [OG_IMAGE],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `Privacy Policy — ${SITE_NAME}`,
+    description: PRIVACY_DESCRIPTION,
+    images: [OG_IMAGE],
+  },
 };
 
 interface PrivacySection {

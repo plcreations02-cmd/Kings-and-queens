@@ -8,7 +8,7 @@ export const HERO_NAV_ITEMS: NavItem[] = [
   { label: "Home", href: "#home" },
   { label: "Explore PGs", href: "#explore" },
   { label: "For PG Owners", href: "#owners" },
-  { label: "About", href: "#about" },
+  { label: "About", href: "#community" },
   { label: "Contact", href: "#contact" },
 ];
 

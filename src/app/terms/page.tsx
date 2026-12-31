@@ -2,11 +2,30 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, FileText, Info, ShieldCheck } from "lucide-react";
 import { SiteFooter } from "@/features/community-footer/components/site-footer";
+import { OG_IMAGE, SITE_NAME } from "@/lib/site-config";
+
+const TERMS_DESCRIPTION =
+  "Terms and Conditions governing use of the Kings & Queens promotional website and ecosystem information.";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions — Kings & Queens",
-  description:
-    "Terms and Conditions governing use of the Kings & Queens promotional website and ecosystem information.",
+  title: "Terms & Conditions",
+  description: TERMS_DESCRIPTION,
+  alternates: {
+    canonical: "/terms",
+  },
+  openGraph: {
+    type: "website",
+    url: "/terms",
+    title: `Terms & Conditions — ${SITE_NAME}`,
+    description: TERMS_DESCRIPTION,
+    images: [OG_IMAGE],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `Terms & Conditions — ${SITE_NAME}`,
+    description: TERMS_DESCRIPTION,
+    images: [OG_IMAGE],
+  },
 };
 
 interface TermsSection {

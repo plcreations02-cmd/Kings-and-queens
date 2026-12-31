@@ -212,8 +212,8 @@ export function HeroSection() {
 
       {/* Subtle Animated Scroll Indicator */}
       <a
-        href="#home"
-        aria-label="Scroll indicator"
+        href="#explore"
+        aria-label="Scroll to explore PGs"
         className="group absolute bottom-5 left-1/2 z-20 flex -translate-x-1/2 flex-col items-center gap-1 text-[10px] font-semibold tracking-widest text-white/90 uppercase drop-shadow"
       >
         <span>Scroll</span>
