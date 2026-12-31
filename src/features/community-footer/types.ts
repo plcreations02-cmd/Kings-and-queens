@@ -45,3 +45,9 @@ export interface FooterLinkItem {
   href?: string;
   note?: string;
 }
+
+export interface OfficialContact {
+  display: string;
+  telHref: string;
+  whatsappHref: string;
+}

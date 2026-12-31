@@ -15,16 +15,16 @@ export function HeroNavbar() {
           <a
             href="#home"
             aria-label="Kings & Queens Home"
-            className="relative z-10 flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-full border border-slate-200/85 bg-white p-0 shadow-[0_6px_20px_rgba(15,23,42,0.14)] transition-transform hover:scale-105 sm:h-14 sm:w-14"
+            className="relative z-10 flex shrink-0 items-center transition-transform hover:scale-105"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/kq-logo-circle.png"
+              src="/kq-logo-trimmed.png"
               alt="Kings & Queens"
-              width={800}
-              height={800}
+              width={785}
+              height={830}
               decoding="async"
-              className="m-0 h-full w-full object-contain p-0"
+              className="h-13 w-auto object-contain sm:h-15"
             />
           </a>
 

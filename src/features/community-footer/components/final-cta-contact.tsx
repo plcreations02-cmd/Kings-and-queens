@@ -5,10 +5,10 @@ import {
   Building2,
   Mail,
   MapPin,
-  Phone,
   Users,
 } from "lucide-react";
 import { motion } from "motion/react";
+import { OfficialContactList } from "./contact-actions";
 
 const ENQUIRY_CHANNELS = [
   {
@@ -111,10 +111,7 @@ export function FinalCtaContact() {
                 <Mail className="h-4 w-4 shrink-0 text-teal-700" />
                 <span>[Official Association Email — To Be Confirmed]</span>
               </div>
-              <div className="flex items-center gap-2.5 rounded-xl border border-dashed border-slate-300 bg-slate-50/80 px-3.5 py-2.5">
-                <Phone className="h-4 w-4 shrink-0 text-teal-700" />
-                <span>[Official Contact Number — To Be Confirmed]</span>
-              </div>
+              <OfficialContactList variant="light" />
               <div className="flex items-center gap-2.5 rounded-xl border border-dashed border-slate-300 bg-slate-50/80 px-3.5 py-2.5">
                 <MapPin className="h-4 w-4 shrink-0 text-teal-700" />
                 <span>[Registered Office Address — To Be Confirmed]</span>

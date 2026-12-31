@@ -5,6 +5,7 @@ import {
   FOOTER_SUPPORT_LINKS,
 } from "../data/community-data";
 import type { FooterLinkItem } from "../types";
+import { OfficialContactList } from "./contact-actions";
 
 function FooterColumn({
   heading,
@@ -64,17 +65,17 @@ export function SiteFooter() {
             <Link
               href="/"
               aria-label="Kings & Queens Home"
-              className="relative z-10 flex h-24 w-24 items-center justify-center overflow-hidden rounded-full border-2 border-teal-200/40 bg-white p-0 shadow-[0_14px_36px_rgba(0,0,0,0.42)] transition-transform hover:scale-[1.03] sm:h-28 sm:w-28"
+              className="relative z-10 inline-flex shrink-0 items-center transition-transform hover:scale-[1.03]"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/kq-logo-circle.png"
+                src="/kq-logo-trimmed.png"
                 alt="Kings & Queens"
-                width={800}
-                height={800}
+                width={785}
+                height={830}
                 loading="lazy"
                 decoding="async"
-                className="m-0 h-full w-full object-contain p-0"
+                className="h-28 w-auto object-contain sm:h-36"
               />
             </Link>
 
@@ -86,6 +87,10 @@ export function SiteFooter() {
             <p className="mt-4 inline-flex items-center rounded-full border border-teal-700/50 bg-teal-950/60 px-3 py-1 text-[11px] font-medium text-teal-200">
               Kings &amp; Queens PG Association Ecosystem
             </p>
+
+            <div className="mt-5 max-w-sm">
+              <OfficialContactList variant="dark" />
+            </div>
           </div>
 
           <div className="lg:col-span-2 lg:col-start-6">

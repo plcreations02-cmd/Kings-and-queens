@@ -1,3 +1,4 @@
+import { LoadingVideoOverlay } from "@/components/loading-video-overlay";
 import { BusinessEcosystemSection } from "@/features/business-ecosystem";
 import { CommunityFooterSection } from "@/features/community-footer";
 import { CustomerExperienceSection } from "@/features/customer-experience";
@@ -9,15 +10,18 @@ import { SmartWalletSection } from "@/features/smart-wallet";
 
 export default function HomePage() {
   return (
-    <main>
-      <HeroSection />
-      <ExplorePgsSection />
-      <PgOwnersSection />
-      <CustomerExperienceSection />
-      <SmartWalletSection />
-      <BusinessEcosystemSection />
-      <OperationsSupportSection />
-      <CommunityFooterSection />
-    </main>
+    <>
+      <LoadingVideoOverlay />
+      <main>
+        <HeroSection />
+        <ExplorePgsSection />
+        <PgOwnersSection />
+        <CustomerExperienceSection />
+        <SmartWalletSection />
+        <BusinessEcosystemSection />
+        <OperationsSupportSection />
+        <CommunityFooterSection />
+      </main>
+    </>
   );
 }

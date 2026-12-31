@@ -1,4 +1,22 @@
-import type { FooterLinkItem, MembershipPillar, ShowcaseItem } from "../types";
+import type {
+  FooterLinkItem,
+  MembershipPillar,
+  OfficialContact,
+  ShowcaseItem,
+} from "../types";
+
+export const OFFICIAL_CONTACTS: readonly OfficialContact[] = [
+  {
+    display: "+91 96061 35280",
+    telHref: "tel:+919606135280",
+    whatsappHref: "https://wa.me/919606135280",
+  },
+  {
+    display: "+91 98443 34307",
+    telHref: "tel:+919844334307",
+    whatsappHref: "https://wa.me/919844334307",
+  },
+] as const;
 
 export const COMMUNITY_ITEMS: ShowcaseItem[] = [
   {
